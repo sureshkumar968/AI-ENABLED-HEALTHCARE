@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Archives and data (download separately)
+*.zip
+mit-bih-arrhythmia-database-*/
+
+# OS
+.DS_Store
+Thumbs.db
